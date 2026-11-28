@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Rave.dj Discord Bot</title>
+  <style>
+    :root {
+      --bg: #0b0b14;
+      --surface: #131426;
+      --surface-alt: #1a1c35;
+      --border: rgba(139, 92, 246, 0.25);
+      --text: #eef0ff;
+      --muted: #a5a9cc;
+      --magenta: #ff2a85;
+      --cyan: #00f0ff;
+      --violet: #8b5cf6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 15% 0%, rgba(255, 42, 133, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 10%, rgba(0, 240, 255, 0.12), transparent 40%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 28px 20px 72px;
+    }
+
+    .container { max-width: 860px; margin: 0 auto; }
+
+    nav.topnav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+      padding: 12px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    nav.topnav .brand { font-weight: 700; color: var(--text); text-decoration: none; }
+    nav.topnav .links { display: flex; gap: 14px; font-size: 0.92rem; }
+    nav.topnav .links a { color: var(--muted); text-decoration: none; padding: 4px 10px; border-radius: 8px; }
+    nav.topnav .links a.active, nav.topnav .links a:hover {
+      color: var(--cyan);
+      background: rgba(0, 240, 255, 0.1);
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, rgba(0, 240, 255, 0.12), rgba(139, 92, 246, 0.16));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: rgba(0, 240, 255, 0.1);
+      border: 1px solid rgba(0, 240, 255, 0.3);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 { margin: 0 0 8px; font-size: clamp(1.75rem, 3.5vw, 2.35rem); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0; }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+    }
+
+    h2 { margin: 0 0 10px; font-size: 1.18rem; color: #fff; }
+    p, ul { margin: 0 0 12px; color: #d8dcf5; }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    li { margin-bottom: 6px; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.87em;
+      background: var(--surface-alt);
+      color: var(--cyan);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topnav">
+      <a class="brand" href="/">🎧 Rave.dj Discord Bot</a>
+      <div class="links">
+        <a href="/">Legal Links</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a class="active" href="/terms">Terms of Service</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="badge">🎧 Rave.dj Discord Bot • Legal</div>
+      <h1>Terms of Service</h1>
+      <p class="meta"><strong>Effective Date:</strong> November 28, 2026 &nbsp;•&nbsp; <strong>Last Updated:</strong> November 28, 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Independent Service Disclaimer</h2>
+      <p>The Rave.dj Discord Bot ("the Bot") is an independent community-built integration and is not affiliated with, endorsed by, or operated by Discord Inc., Rave Inc. (<code>rave.dj</code>), Google LLC (YouTube), or Spotify AB. By using the Bot, you also agree to abide by the <a href="https://discord.com/terms" target="_blank" rel="noopener">Discord Terms of Service</a> and <a href="https://rave.dj/terms.html" target="_blank" rel="noopener">Rave.dj Terms of Use</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Acceptable Use</h2>
+      <ul>
+        <li>Use Slash Commands (<code>/makemashup</code>, <code>/makemix</code>, <code>/crate</code>, <code>/play</code>) responsibly for personal, non-commercial entertainment.</li>
+        <li>Do not spam automated command floods or attempt to overload the Bot or <code>rave.dj</code> render queues.</li>
+        <li>Do not submit unlawful, hateful, or policy-violating media links.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Third-Party Rendering &amp; Availability</h2>
+      <p>All AI mashups and DJ mixes are generated and hosted on <code>https://rave.dj/mix</code>. The Bot is provided <strong>"AS IS"</strong> without warranties regarding uptime, queue wait times, or third-party media retention.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Privacy Policy</h2>
+      <p>Read our <a href="/privacy">Privacy Policy</a> to see how the Bot handles transient, in-memory Discord command data with zero persistent database storage.</p>
+    </section>
+
+    <footer>
+      Rave.dj Discord Bot • Terms of Service • Last Updated November 28, 2026
+    </footer>
+  </div>
+</body>
+</html>
